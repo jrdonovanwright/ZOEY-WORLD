@@ -1,0 +1,7 @@
+{
+  "name": " Zoey's World 1.0",
+  "description": "An AI-powered culturally affirming learning app for children.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
